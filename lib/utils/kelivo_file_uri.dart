@@ -163,12 +163,14 @@ final class KelivoFileUri {
     return _encodeSegments(parts);
   }
 
-  /// Known production bundle / package identifiers that own managed roots.
+  /// Known production and test bundle / package identifiers that own managed roots.
   /// Substring matches (e.g. `com.other.kelivo.notes`) are intentionally
   /// rejected — only exact whitelist entries count.
   static const Set<String> _knownBundleIds = {
     'com.psyche.kelivo',
     'psyche.kelivo',
+    'com.psyche.kelivo.test',
+    'psyche.kelivo.test',
   };
 
   /// Windows AppData folder name (Flutter BINARY_NAME). Compared
